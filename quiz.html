@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz CSS - Variáveis e BEM</title>
+  <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+
+  <h1>🧠 Quiz CSS</h1>
+  <p>Teste seus conhecimentos sobre Variáveis CSS e BEM</p>
+
+  <form id="quiz">
+
+    <!-- QUESTÃO 1 -->
+    <div class="question">
+      <p>1️⃣ Onde as variáveis CSS geralmente são definidas?</p>
+
+      <label>
+        <input type="radio" name="q1" value="a">
+        Dentro do body
+      </label>
+
+      <label>
+        <input type="radio" name="q1" value="b">
+        No seletor :root
+      </label>
+
+      <label>
+        <input type="radio" name="q1" value="c">
+        Dentro do HTML
+      </label>
+    </div>
+
+    <!-- QUESTÃO 2 -->
+    <div class="question">
+      <p>2️⃣ Qual é a forma correta de usar uma variável CSS?</p>
+
+      <label>
+        <input type="radio" name="q2" value="a">
+        color: --cor-primaria;
+      </label>
+
+      <label>
+        <input type="radio" name="q2" value="b">
+        color: cor-primaria;
+      </label>
+
+      <label>
+        <input type="radio" name="q2" value="c">
+        color: var(--cor-primaria);
+      </label>
+    </div>
+
+    <!-- QUESTÃO 3 -->
+    <div class="question">
+      <p>3️⃣ No BEM, o que é um Block?</p>
+
+      <label>
+        <input type="radio" name="q3" value="a">
+        Uma variação de estilo
+      </label>
+
+      <label>
+        <input type="radio" name="q3" value="b">
+        Um componente principal
+      </label>
+
+      <label>
+        <input type="radio" name="q3" value="c">
+        Um detalhe visual
+      </label>
+    </div>
+
+    <!-- QUESTÃO 4 -->
+    <div class="question">
+      <p>4️⃣ Qual nome segue corretamente o padrão BEM?</p>
+
+      <label>
+        <input type="radio" name="q4" value="a">
+        card-title-active
+      </label>
+
+      <label>
+        <input type="radio" name="q4" value="b">
+        card__title--active
+      </label>
+
+      <label>
+        <input type="radio" name="q4" value="c">
+        card--title__active
+      </label>
+    </div>
+
+    <button type="button" onclick="corrigirQuiz()">✅ Corrigir</button>
+
+  </form>
+
+  <div id="resultado"></div>
+
+  <script src="quiz.js"></script>
+</body>
+</html>

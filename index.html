@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Organizado</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🎨 Organizando o CSS</h1>
+
+  <section class="explanation">
+    <h2>📌 Variáveis CSS</h2>
+    <p>
+      Variáveis permitem reutilizar valores no CSS.<br>
+      Elas são definidas no <strong>:root</strong> e usadas com <strong>var()</strong>.
+    </p>
+    <code>
+      --cor-primaria: #6c63ff;<br>
+      color: var(--cor-primaria);
+    </code>
+  </section>
+
+  <section class="explanation">
+    <h2>📦 BEM (Block, Element, Modifier)</h2>
+    <p>
+      BEM é uma forma organizada de nomear classes.
+    </p>
+    <ul>
+      <li><strong>Block:</strong> .card</li>
+      <li><strong>Element:</strong> .card__title</li>
+      <li><strong>Modifier:</strong> .card--highlight</li>
+    </ul>
+  </section>
+
+  <!-- CARD NORMAL -->
+  <div class="card">
+    <h3 class="card__title">Card Normal</h3>
+    <p class="card__text">
+      Este é um bloco <strong>.card</strong> usando variáveis CSS.
+    </p>
+    <button class="card__button">Botão padrão</button>
+  </div>
+
+  <!-- CARD COM MODIFICADOR -->
+  <div class="card card--highlight">
+    <h3 class="card__title">Card com Modifier</h3>
+    <p class="card__text">
+      Este card usa <strong>.card--highlight</strong>.
+    </p>
+    <button class="card__button card__button--danger">
+      Botão perigo
+    </button>
+  </div>
+
+  <a href="quiz.html" class="btn-quiz">
+    🧠 Ir para o Quiz
+  </a>
+
+</body>
+</html>
